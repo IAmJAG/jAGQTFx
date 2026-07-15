@@ -1,0 +1,41 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "current file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "main",
+            "type": "debugpy",
+            "request": "launch",
+            "program": ".\\src\\main.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "eNuts",
+            "type": "debugpy",
+            "request": "launch",
+            "program": ".\\src\\main.py",
+            "args": ["--launch", "eNuts", "--clean"],
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "clean",
+            "type": "debugpy",
+            "request": "launch",
+            "program": ".\\src\\clean.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ]
+}
